@@ -1,0 +1,12 @@
+# Example logrotate policy for operators who opt into AUDIT_LOG_STDOUT=true
+# Copy to /etc/logrotate.d/orea-meet and match `rotate` to AUDIT_LOG_RETENTION_DAYS (default 30).
+/var/log/orea-meet/*.log {
+    daily
+    rotate 30
+    maxage 30
+    missingok
+    notifempty
+    compress
+    delaycompress
+    copytruncate
+}

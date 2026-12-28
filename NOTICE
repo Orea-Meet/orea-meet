@@ -1,0 +1,39 @@
+# Orea Meet Notices
+
+Copyright © 2026:
+
+- **Z. Hasan (MD Zahidul Hasan Khan)** — Co-founder & Author
+- **Fardin Elham Siam** — Co-founder & Author
+- **Orea Meet Contributors** — As to their respective original contributions
+
+## License
+
+Orea Meet is licensed under the **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)**. See `LICENSE` for the complete license text.
+
+## Copyright Ownership & Joint Work
+
+Each author and contributor retains copyright in their original contributions unless a valid separate agreement states otherwise. Neither founder holds exclusive commercial rights over the codebase or may privately relicense contributor-owned code outside `AGPL-3.0-only` without the relevant copyright holders' consent (`CONTRIBUTING.md`).
+
+Jointly authored work must not be treated as exclusively owned by one party without authorization; additional licensing exceptions for jointly owned work require **written consent from all relevant copyright holders**. Exact ownership shares depend on applicable law and documented authorship records.
+
+## Project Identity
+
+Orea Meet operates under the **XPS** brand umbrella. XPS is currently a brand identity and not a separate registered legal entity or copyright-holding corporation.
+
+## Privacy Commitments
+
+Zero-data-exploitation privacy commitments apply to the **official hosted service** (`orea.xps-global.site`) and are documented in `PRIVACY.md`. Independent deployments are responsible for their own privacy policies and compliance.
+
+## Branding & Trademarks
+
+Rights in the **Orea Meet** name and official logos are reserved separately under `TRADEMARKS.md`. Consistent with Section 7(e) of `AGPL-3.0-only`, `LICENSE` grants no trademark rights, and this notice makes no claim of trademark registration.
+
+## Third-Party Materials
+
+Third-party libraries, fonts, and icons remain governed by their respective copyright owners and licenses — see `THIRD_PARTY_NOTICES.md`.
+
+## Contact
+
+- Website: https://orea.xps-global.site
+- Email: `orea@xps-global.site`
+- GitHub: https://github.com/Orea-Meet

@@ -1,0 +1,21 @@
+# Exclude generated build, dev, test, and secret files from git archive / release ZIPs
+dev-dist/ export-ignore
+dist/ export-ignore
+build/ export-ignore
+test-results/ export-ignore
+playwright-report/ export-ignore
+blob-report/ export-ignore
+coverage/ export-ignore
+node_modules/ export-ignore
+.vite/ export-ignore
+*.tsbuildinfo export-ignore
+*.log export-ignore
+.env export-ignore
+.env.local export-ignore
+.env.*.local export-ignore
+.env.development export-ignore
+.env.production export-ignore
+.env.test export-ignore
+.env.staging export-ignore
+.env.secret* export-ignore
+data/ export-ignore

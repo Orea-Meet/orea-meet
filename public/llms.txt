@@ -1,0 +1,19 @@
+# Orea Meet
+
+> Minimalist, privacy-first browser video conferencing with real-time video, audio, screen sharing, chat, and collaborative whiteboard.
+
+## Applications
+
+- [Orea Meet Home](https://orea.xps-global.site/): Create instant video conference rooms and access tools
+- [Join Meeting Portal](https://orea.xps-global.site/join): Enter 6-digit meeting access code or paste direct meeting URL
+- [Authentication](https://orea.xps-global.site/login): Sign in with Xaccount, Google, or guest access
+- [Changelog](https://orea.xps-global.site/changelog): Release notes and product updates for Orea Meet
+- [Ideas](https://orea.xps-global.site/ideas): Community feature requests and roadmap suggestions
+- [Privacy Policy](https://orea.xps-global.site/privacy): Privacy commitments and current data-handling practices
+- [Terms of Service](https://orea.xps-global.site/terms): Platform usage terms and acceptable use guidelines
+
+## Open Source & Socials
+
+- [Open Source (GitHub)](https://github.com/Orea-Meet/orea-meet): Official Orea Meet open-source repository (`AGPL-3.0-only`)
+- [Facebook](https://facebook.com/oreameet): Official Orea Meet Facebook page
+- [Instagram](https://www.instagram.com/orea_meet): Official Orea Meet Instagram profile
